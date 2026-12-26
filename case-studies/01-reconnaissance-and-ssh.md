@@ -77,7 +77,3 @@ The team repeated the SSH connectivity test on an equivalent isolated network an
 ## Technical resources
 
 [Wireshark display filters](../detection/wireshark-filters.md)
-
-## Project context
-
-Collaborative coursework. My documented contribution included lab construction, evidence collection, attack reconstruction and MITRE ATT&CK mapping. Detection engineering and mitigation validation were completed as part of the team investigation.

@@ -43,8 +43,6 @@ The combined search aligned IDS alerts with firewall and proxy decisions. This c
 
 These investigations demonstrate practical skills applicable to SOC alert triage, network forensics and incident response: identifying suspicious patterns, building evidence-backed timelines, evaluating the significance of alerts and recommending controls that reduce exposure.
 
-## Project context
+---
 
-Completed as collaborative Network Security and Forensics coursework (September–October 2026). Case 01 uses an authorized, isolated virtual lab; Case 02 uses a supplied synthetic incident dataset. Selected original evidence screenshots and documented queries are included; the original reports and raw evidence packages are not redistributed.
-
-**Menahal Saghir Chaudhry** · [Portfolio](https://menahal.me) · [LinkedIn](https://www.linkedin.com/in/msc-menahal/)
+‼️ **Note:** This project is shared for career and portfolio purposes only. Reusing, copying, or submitting this work as your own, especially for academic credit, is not permitted and may violate academic integrity policies.

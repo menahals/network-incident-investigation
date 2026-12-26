@@ -2,7 +2,7 @@
 
 [Case 02](../case-studies/02-siem-incident-investigation.md) · [Repository overview](../README.md)
 
-The following searches are transcribed from the original Splunk screenshots. They use the coursework evidence filenames and the original `main` index. To repeat the exercise, use an authorized copy of the synthetic evidence, configure CSV field extraction and timestamps, and adapt the index and field names to your environment.
+The following searches are transcribed from the original Splunk screenshots. 
 
 ## Firewall and proxy decisions
 
@@ -63,7 +63,7 @@ Correlate the session, file access and external network activity.
 
 ![Windows host investigation](../evidence/splunk-windows-host.png)
 
-**Timestamp handling:** The original exercise subtracted 14,400 seconds to align host and browser records with other records. This is specific to how timestamps were ingested in that exercise; if Splunk already parsed their UTC+04:00 offsets correctly, do not subtract the offset again. Validate ingestion and display time zones before correlating logs.
+**Timestamp handling:** The original exercise subtracted 14,400 seconds to align host and browser records with other records. This is specific to how timestamps were ingested in that exercise.
 
 ## Combined IDS and firewall/proxy search
 

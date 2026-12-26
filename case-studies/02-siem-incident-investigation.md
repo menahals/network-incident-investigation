@@ -80,4 +80,3 @@ The evidence supports temporary research-portal disruption during abnormal traff
 
 - [Splunk SPL searches](../detection/splunk-searches.md)
 - [Proposed Snort rule](../detection/proposed-snort-rule.md)
-

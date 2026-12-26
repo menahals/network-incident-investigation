@@ -15,4 +15,4 @@ alert tcp any any -> 10.20.1.20 443 (msg:"Possible excessive TCP SYN traffic to 
 | Stateless inspection | Match activity without requiring an established session |
 | Detection filter | Track matching packets per source over a defined interval |
 
-This is a proposed rule, not a validated production detection. Tune thresholds using authorized baseline traffic and validate the rule in the chosen Snort version before deployment.
+This is a proposed rule, not a validated production detection. 
